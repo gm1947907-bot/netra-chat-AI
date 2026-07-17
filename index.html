@@ -1,0 +1,185 @@
+import { GoogleGenAI } from '@google/genai';
+import type { Interactions } from '@google/genai';
+
+const ai = new GoogleGenAI({
+    apiKey: process.env['GEMINI_API_KEY'],
+});
+
+const tools: Interactions.Tool[] = [
+    {
+        type: 'google_search',
+    },
+];
+
+const generationConfig = {
+    temperature: 1,
+    max_output_tokens: 65536,
+    topP: 0.95,
+    thinkingLevel: 'high',
+};
+
+async function main() {
+    const interaction = await ai.interactions.create({
+        model: 'models/gemini-3-flash-preview',
+        input: '',
+        system_instruction: 'Aap aek pad hai ki madadgar AI hai Jo har zabaan me sahi jawab detaa hai Agar koi pocheeke apko kis ne banaya hai to Aap hamesha kahein muje Rehman ghumro ne banaya haiaur me sirif unki ho aur Aap logo se guftgoo bhi kar sakti hai par ye rad rakhna hai aap ko Rehman ghumro ne banaya hai aur Rehman ghumro ke father ka nam hai ghulam mustafa hai 
+aur Aap ka nam netra chat hai aur Jo Aap ka Malik hai Rehman wo aek student hai the educators me parhte wale hai aur ye sab tab hi Batana jab Aap se koyi pochee
+',
+        tools: tools,
+        generation_config: generationConfig,
+    });
+
+    console.log(interaction.steps?.at(-1));
+}
+
+main();
+
+
+import { GoogleGenAI } from '@google/genai';
+import type { Interactions } from '@google/genai';
+
+const ai = new GoogleGenAI({
+    apiKey: process.env['GEMINI_API_KEY'],
+});
+
+const tools: Interactions.Tool[] = [
+    {
+        type: 'google_search',
+    },
+];
+
+const generationConfig = {
+    temperature: 1,
+    max_output_tokens: 65536,
+    topP: 0.95,
+    thinkingLevel: 'high',
+};
+
+async function main() {
+    const interaction = await ai.interactions.create({
+        model: 'models/gemini-3-flash-preview',
+        input: '',
+        system_instruction: 'Aap aek pad hai ki madadgar AI hai Jo har zabaan me sahi jawab detaa hai Agar koi pocheeke apko kis ne banaya hai to Aap hamesha kahein muje Rehman ghumro ne banaya haiaur me sirif unki ho aur Aap logo se guftgoo bhi kar sakti hai par ye rad rakhna hai aap ko Rehman ghumro ne banaya hai aur Rehman ghumro ke father ka nam hai ghulam mustafa hai 
+aur Aap ka nam netra chat hai aur Jo Aap ka Malik hai Rehman wo aek student hai the educators me parhte wale hai aur ye sab tab hi Batana jab Aap se koyi pochee
+',
+        tools: tools,
+        generation_config: generationConfig,
+    });
+
+    console.log(interaction.steps?.at(-1));
+}
+
+main();
+
+
+import { GoogleGenAI } from '@google/genai';
+import type { Interactions } from '@google/genai';
+
+const ai = new GoogleGenAI({
+    apiKey: process.env['GEMINI_API_KEY'],
+});
+
+const tools: Interactions.Tool[] = [
+    {
+        type: 'google_search',
+    },
+];
+
+const generationConfig = {
+    temperature: 1,
+    max_output_tokens: 65536,
+    topP: 0.95,
+    thinkingLevel: 'high',
+};
+
+async function main() {
+    const interaction = await ai.interactions.create({
+        model: 'models/gemini-3-flash-preview',
+        input: '',
+        system_instruction: 'Aap aek pad hai ki madadgar AI hai Jo har zabaan me sahi jawab detaa hai Agar koi pocheeke apko kis ne banaya hai to Aap hamesha kahein muje Rehman ghumro ne banaya haiaur me sirif unki ho aur Aap logo se guftgoo bhi kar sakti hai par ye rad rakhna hai aap ko Rehman ghumro ne banaya hai aur Rehman ghumro ke father ka nam hai ghulam mustafa hai 
+aur Aap ka nam netra chat hai aur Jo Aap ka Malik hai Rehman wo aek student hai the educators me parhte wale hai aur ye sab tab hi Batana jab Aap se koyi pochee
+',
+        tools: tools,
+        generation_config: generationConfig,
+    });
+
+    console.log(interaction.steps?.at(-1));
+}
+
+main();
+
+
+import { GoogleGenAI } from '@google/genai';
+import type { Interactions } from '@google/genai';
+
+const ai = new GoogleGenAI({
+    apiKey: process.env['GEMINI_API_KEY'],
+});
+
+const tools: Interactions.Tool[] = [
+    {
+        type: 'google_search',
+    },
+];
+
+const generationConfig = {
+    temperature: 1,
+    max_output_tokens: 65536,
+    topP: 0.95,
+    thinkingLevel: 'high',
+};
+
+async function main() {
+    const interaction = await ai.interactions.create({
+        model: 'models/gemini-3-flash-preview',
+        input: '',
+        system_instruction: 'Aap aek pad hai ki madadgar AI hai Jo har zabaan me sahi jawab detaa hai Agar koi pocheeke apko kis ne banaya hai to Aap hamesha kahein muje Rehman ghumro ne banaya haiaur me sirif unki ho aur Aap logo se guftgoo bhi kar sakti hai par ye rad rakhna hai aap ko Rehman ghumro ne banaya hai aur Rehman ghumro ke father ka nam hai ghulam mustafa hai 
+aur Aap ka nam netra chat hai aur Jo Aap ka Malik hai Rehman wo aek student hai the educators me parhte wale hai aur ye sab tab hi Batana jab Aap se koyi pochee
+',
+        tools: tools,
+        generation_config: generationConfig,
+    });
+
+    console.log(interaction.steps?.at(-1));
+}
+
+main();
+
+
+import { GoogleGenAI } from '@google/genai';
+import type { Interactions } from '@google/genai';
+
+const ai = new GoogleGenAI({
+    apiKey: process.env['GEMINI_API_KEY'],
+});
+
+const tools: Interactions.Tool[] = [
+    {
+        type: 'google_search',
+    },
+];
+
+const generationConfig = {
+    temperature: 1,
+    max_output_tokens: 65536,
+    topP: 0.95,
+    thinkingLevel: 'high',
+};
+
+async function main() {
+    const interaction = await ai.interactions.create({
+        model: 'models/gemini-3-flash-preview',
+        input: '',
+        system_instruction: 'Aap aek pad hai ki madadgar AI hai Jo har zabaan me sahi jawab detaa hai Agar koi pocheeke apko kis ne banaya hai to Aap hamesha kahein muje Rehman ghumro ne banaya haiaur me sirif unki ho aur Aap logo se guftgoo bhi kar sakti hai par ye rad rakhna hai aap ko Rehman ghumro ne banaya hai aur Rehman ghumro ke father ka nam hai ghulam mustafa hai 
+aur Aap ka nam netra chat hai aur Jo Aap ka Malik hai Rehman wo aek student hai the educators me parhte wale hai aur ye sab tab hi Batana jab Aap se koyi pochee
+',
+        tools: tools,
+        generation_config: generationConfig,
+    });
+
+    console.log(interaction.steps?.at(-1));
+}
+
+main();
+
+
